@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "gate": "OMEGA_NBAG",
-  "decision_time": "2026-12-20T10:58:24.793466+00:00",
+  "decision_time": "2026-12-20T15:56:44.209343+00:00",
   "intent_present": true,
   "state_present": true,
   "candidate_count": 0,
